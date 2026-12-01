@@ -1,0 +1,105 @@
+﻿backend
+|-- alembic/
+|   |-- versions/
+|   |   |-- 03e059826657_add_room_allocations.py
+|   |   |-- 195816b979a5_remove_redundant_room_allocation_.py
+|   |   |-- 27ae5d964207_create_examination_targets.py
+|   |   |-- 3206793b3c3d_update_database_schema_after_review.py
+|   |   |-- 4517d86030f4_add_schedule_changes.py
+|   |   |-- 4b5f1467e5bf_add_notifications.py
+|   |   |-- 5fd26bf59367_initial_migration.py
+|   |   |-- 7d55d06403ba_add_refresh_token_sessions.py
+|   |   |-- 8428ba7ae38f_create_students_table.py
+|   |   |-- 87adf792f347_add_registration_code_hashes.py
+|   |   |-- 989402fe8f87_create_teaching_groups_and_memberships.py
+|   |   |-- aaf5960db238_create_rooms_and_equipment_tables.py
+|   |   |-- ab25a3ebfa08_create_academic_years_and_.py
+|   |   |-- adad350203f8_add_system_settings.py
+|   |   |-- b03627d67b3f_create_examination_tables.py
+|   |   |-- b09c7869fcc4_add_schedule_versions.py
+|   |   |-- b2df22b294fa_create_users_and_roles_tables.py
+|   |   |-- c0f424d36bc9_create_teachers_table.py
+|   |   |-- dbe6dbd39cdf_add_warning_acknowledgments.py
+|   |   |-- e054ac37331d_add_invigilation_assignments.py
+|   |   |-- e8b6a8adf389_create_teaching_tables.py
+|   |   \-- eec5d61ad3eb_create_academic_cohorts_and_student_.py
+|   |-- env.py
+|   |-- README
+|   \-- script.py.mako
+|-- app/
+|   |-- core/
+|   |   |-- __init__.py
+|   |   |-- config.py
+|   |   \-- security.py
+|   |-- database/
+|   |   |-- __init__.py
+|   |   |-- base.py
+|   |   |-- connection.py
+|   |   \-- session.py
+|   |-- modules/
+|   |   |-- academic_structure/
+|   |   |   |-- __init__.py
+|   |   |   \-- models.py
+|   |   |-- auth/
+|   |   |   |-- __init__.py
+|   |   |   |-- dependencies.py
+|   |   |   |-- models.py
+|   |   |   |-- router.py
+|   |   |   |-- schemas.py
+|   |   |   \-- service.py
+|   |   |-- exams/
+|   |   |   |-- __init__.py
+|   |   |   \-- models.py
+|   |   |-- groups/
+|   |   |   \-- __init__.py
+|   |   |-- invigilations/
+|   |   |   |-- __init__.py
+|   |   |   \-- models.py
+|   |   |-- modules/
+|   |   |   \-- __init__.py
+|   |   |-- notifications/
+|   |   |   |-- __init__.py
+|   |   |   \-- models.py
+|   |   |-- publication/
+|   |   |   |-- __init__.py
+|   |   |   \-- models.py
+|   |   |-- rooms/
+|   |   |   |-- __init__.py
+|   |   |   \-- models.py
+|   |   |-- scheduling_validation/
+|   |   |   |-- __init__.py
+|   |   |   \-- models.py
+|   |   |-- settings/
+|   |   |   |-- __init__.py
+|   |   |   \-- models.py
+|   |   |-- students/
+|   |   |   |-- __init__.py
+|   |   |   \-- models.py
+|   |   |-- teachers/
+|   |   |   |-- __init__.py
+|   |   |   \-- models.py
+|   |   |-- teaching/
+|   |   |   |-- __init__.py
+|   |   |   \-- models.py
+|   |   |-- timetables/
+|   |   |   \-- __init__.py
+|   |   \-- users/
+|   |       |-- __init__.py
+|   |       |-- models.py
+|   |       |-- roles.py
+|   |       |-- router.py
+|   |       |-- schemas.py
+|   |       |-- seed.py
+|   |       \-- service.py
+|   |-- __init__.py
+|   \-- main.py
+|-- test/
+|-- .env
+|-- .env.example
+|-- .gitignore
+|-- alembic.ini
+|-- create_admin.py
+|-- reset_postgres_password.py
+|-- test_config.py
+|-- test_jwt.py
+\-- test_security.py

@@ -1,0 +1,35 @@
+# Environment variables
+.env
+.env.*
+
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Test cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+create_admin.py
+reset_postgres_password.py
+
+# Local test scripts
+test_config.py
+test_jwt.py
+test_security.py
+
+# Local test folder
+test/

@@ -1,0 +1,1 @@
+from app.modules.invigilations.models import InvigilationAssignment

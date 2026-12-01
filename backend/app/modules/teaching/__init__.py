@@ -1,0 +1,1 @@
+from app.modules.teaching.models import Subject, SubjectTeacher, SubjectOffering
